@@ -1,0 +1,16 @@
+*.log
+logs/
+
+.env
+.env.local
+
+node_modules/
+vendor/
+
+.DS_Store
+Thumbs.db
+
+.vscode/
+.idea/
+*.suo
+*.nx
